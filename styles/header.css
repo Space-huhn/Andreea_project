@@ -77,6 +77,21 @@ header .down {
     font-size: 8px;
 }
 
+@media (max-width: 576px) {
+    .header_logo img {
+        width: 100px;
+        height: auto;
+    }
+
+    .header_nav {
+        gap: 20px;
+    }
+
+    .header_nav_list {
+        gap: 15px;
+    }
+
+}
 
 .header_nav_item {}
 

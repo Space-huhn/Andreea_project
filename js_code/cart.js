@@ -34,7 +34,7 @@ function renderCart() {
                 </button>
             </div>
 
-            <div class="price">${product.price}.00L</div>
+            <div class="price">${product.price}L</div>
 
             <div class="qty">
                 <button class="dec" data-id="${item.id}">-</button>

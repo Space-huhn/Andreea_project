@@ -1,5 +1,3 @@
-
-
 document.addEventListener("DOMContentLoaded", function () {
     const headerContainer = document.querySelector(".header-container");
     const cartProducts = JSON.parse(localStorage.getItem("cart"));

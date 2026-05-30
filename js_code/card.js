@@ -63,21 +63,9 @@ function renderProducts(products) {
                     <p class="product-card-category">${product.category}</p>
                     <p class="product-card-name"> ${product.name}</p>
                     <p class="product-card-price">${product.price}L</p>
-                    <div class="product-card-quantityType">
-                    ${product.piecesInKit
-                ? product.piecesInKit
-                    .map(el => `
-                                                <span class="product-card-quantity">
-                                                    ${el} pcs
-                                                </span>
-                                            `)
-                    .join("")
-                : ""
-            }
-                    </div>
-                        <button class="product-card-button" data-id=${product.id}>Adaugă</button>
-                    </div>
-                `;
+                                        <button class="product-card-button" data-id=${product.id}>Adaugă</button>
+                    </div >
+            `;
 
         productsContainer.appendChild(card);
     });
